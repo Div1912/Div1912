@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Divyanshu 👋</h1>
 
 <p align="center">
-  <b>Backend AI Engineer in the making</b> · B.Tech CSE @ Sister Nivedita University (R24) · CGPA 8.5
+  <b>Backend AI Engineer in the making</b> · B.Tech CSE @ Sister Nivedita University .
   <br/>
   Building real systems at the intersection of AI, data, and infrastructure
 </p>
@@ -13,7 +13,7 @@
 
 ---
 
-## What I'm building
+## What I Built
 
 **[Suvidha AI](https://github.com/Div1912/suvidha-ai)** — AI platform empowering 15M+ gig workers in India with earnings forecasting (LSTM), demand heatmaps, bias detection (Isolation Forest), and a Hindi-first AI assistant via AWS Bedrock. Built for the AI for Bharat Hackathon.
 
